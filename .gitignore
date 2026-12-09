@@ -1,0 +1,5 @@
+# Jangan pernah upload folder library (ukurannya besar)
+node_modules/
+
+# Jangan pernah upload file .env (berisi API Key rahasia!)
+.env
